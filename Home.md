@@ -8,6 +8,20 @@ Tasks
 - [ ] Get running with compose on the NAS
 - [ ] Figure out boost options for search keys
 - [ ] readahead size issue when running on mdraid?
+- [ ] need [mapping](https://docs.elastic.co/search-ui/tutorials/elasticsearch#examples) for searchahead? 
+
+Try preload? 
+```
+PUT /podcasts
+{
+  "settings": {
+    "index.store.preload": [
+      "nvd",
+      "dvd"
+    ]
+  }
+}
+```
 
 ## UI
 https://github.com/elastic/app-search-reference-ui-react - this one is using old node. Examples in the other repo are more up to date https://github.com/elastic/search-ui. Good next step to update https://docs.elastic.co/search-ui/api/react/components/result#view-customization. Need to know the difference between filterable, facetable, and searchable. https://docs.elastic.co/search-ui/tutorials/elasticsearch
