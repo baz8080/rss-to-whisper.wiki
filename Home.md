@@ -25,7 +25,9 @@ PUT /podcasts
 ```
 
 ## UI
-https://github.com/elastic/app-search-reference-ui-react - this one is using old node. Examples in the other repo are more up to date https://github.com/elastic/search-ui. Good next step to update https://docs.elastic.co/search-ui/api/react/components/result#view-customization. Need to know the difference between filterable, facetable, and searchable. https://docs.elastic.co/search-ui/tutorials/elasticsearch
+* https://github.com/elastic/app-search-reference-ui-react - this one is using old node. Examples in the other repo are more up to date * https://github.com/elastic/search-ui. Good next step to update 
+* https://docs.elastic.co/search-ui/api/react/components/result#view-customization. Need to know the difference between filterable, facetable, and searchable. 
+* https://docs.elastic.co/search-ui/tutorials/elasticsearch
 
 ## Elastic setup
 * [Docker setup](https://github.com/elastic/elasticsearch?tab=readme-ov-file#run-elasticsearch-locally).
