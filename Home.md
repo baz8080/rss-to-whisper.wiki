@@ -1,14 +1,15 @@
 Tasks
 
-- [ ] ISO8601 the episode creation times
-- [ ] Get podcasts with media type set to `audio/mp3`
-- [ ] Have a local run option just to generate index, skip whisper/download/transcribe
+- [x] ISO8601 the episode creation times
+- [x] Get podcasts with media type set to `audio/mp3`
+- [x] Have a local run option just to generate index, skip whisper/download/transcribe
 - [ ] Differential builds 
 - [ ] Index chunk size
-- [ ] Get running with compose on the NAS
+- [x] Get running with compose on the NAS
 - [ ] Figure out boost options for search keys
 - [ ] readahead size issue when running on mdraid?
 - [ ] need [mapping](https://docs.elastic.co/search-ui/tutorials/elasticsearch#examples) for searchahead? 
+- [ ] ufuzzy on the frontend for fuzzy matching & highlighting
 
 Try preload? 
 ```
