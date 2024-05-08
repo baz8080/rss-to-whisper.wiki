@@ -4,25 +4,12 @@ Tasks
 - [x] Get podcasts with media type set to `audio/mp3`
 - [x] Have a local run option just to generate index, skip whisper/download/transcribe
 - [ ] Differential builds 
-- [ ] Index chunk size
+- [x] Index chunk size
 - [x] Get running with compose on the NAS
 - [ ] Figure out boost options for search keys
 - [ ] readahead size issue when running on mdraid?
 - [ ] need [mapping](https://docs.elastic.co/search-ui/tutorials/elasticsearch#examples) for searchahead? 
 - [ ] ufuzzy on the frontend for fuzzy matching & highlighting
-
-Try preload? 
-```
-PUT /podcasts
-{
-  "settings": {
-    "index.store.preload": [
-      "nvd",
-      "dvd"
-    ]
-  }
-}
-```
 
 ## UI
 * https://github.com/elastic/app-search-reference-ui-react - this one is using old node. Examples in the other repo are more up to date * https://github.com/elastic/search-ui. Good next step to update 
